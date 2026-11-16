@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="teal_200">#03DAC5</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Màu sắc thống kê Covid-19 đúng theo giao diện đề bài Lab 10 -->
+    <color name="covid_confirmed">#F9F400</color>
+    <color name="covid_recovered">#33D126</color>
+    <color name="covid_critical">#D98200</color>
+    <color name="covid_deaths">#C62828</color>
+    <color name="covid_text_dark">#1A1A1A</color>
+</resources>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Quyền truy cập Internet cho Google Maps & API Covid-19 -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <!-- Quyền truy cập GPS / Vị trí thiết bị cho Bài 01 -->
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Lab10_52300036"
+        tools:targetApi="34">
+
+        <!-- Google Maps API Key (nhập key của bạn trong res/values/strings.xml) -->
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="@string/google_maps_key" />
+
+        <!-- Màn hình chính chọn Bài 01 hoặc Bài 02 -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Bài 01: Google Map GPS Tracker -->
+        <activity
+            android:name=".MapsActivity"
+            android:exported="false"
+            android:label="@string/title_activity_maps" />
+
+        <!-- Bài 02: Thống kê số liệu Covid-19 -->
+        <activity
+            android:name=".Covid19Activity"
+            android:exported="false"
+            android:label="@string/title_activity_covid19" />
+
+        <!-- Bài 02: Danh sách quốc gia -->
+        <activity
+            android:name=".CountryListActivity"
+            android:exported="false"
+            android:label="@string/title_activity_country_list" />
+
+    </application>
+
+</manifest>

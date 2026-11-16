@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="title_activity_maps">My Application</string>
+    <string name="title_activity_covid19">Covid19</string>
+    <string name="title_activity_country_list">Select Country</string>
+
+    <!--
+        TODO: Thay YOUR_GOOGLE_MAPS_API_KEY bằng Google Maps SDK for Android API Key của bạn
+        (Lấy tại Google Cloud Console -> Maps SDK for Android)
+    -->
+    <string name="google_maps_key" translatable="false">YOUR_GOOGLE_MAPS_API_KEY</string>
+
+    <!--
+        TODO: Thay YOUR_RAPIDAPI_KEY bằng X-RapidAPI-Key từ https://rapidapi.com/Gramzivi/api/covid-19-data
+        (Nếu chưa nhập key, ứng dụng tự động dùng API tương đương disease.sh để vẫn chạy được ngay)
+    -->
+    <string name="rapidapi_key" translatable="false">YOUR_RAPIDAPI_KEY</string>
+
+    <string name="all_countries">All Countries</string>
+    <string name="label_confirmed">Confirmed</string>
+    <string name="label_recovered">Recovered</string>
+    <string name="label_critical">Critical</string>
+    <string name="label_deaths">Deaths</string>
+    <string name="menu_select_country">Select Country</string>
+    <string name="menu_refresh">Refresh</string>
+    <string name="menu_api_key">Set RapidAPI Key</string>
+</resources>
